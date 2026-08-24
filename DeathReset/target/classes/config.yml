@@ -1,0 +1,16 @@
+# DeathReset configuration
+# The original world is kept loaded as the lobby.
+lobby-world: world
+# A fresh active world is generated after each death.
+active-world: world1
+# world1 is always hardcore and locked to Hard difficulty.
+hardcore: true
+# Preserve these settings when recreating the world.
+generate-structures: true
+
+messages:
+  reset-start: '&cA player died! New world generating, please hold...'
+  join-start: '&eJoining new world, please hold...'
+  reset-complete: '&aWorld Reset Complete'
+  disabled: '&eDeathReset is disabled.'
+  no-permission: '&cYou do not have permission.'

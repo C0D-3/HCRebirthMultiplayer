@@ -1,0 +1,38 @@
+name: DeathReset
+version: 1.2.2
+main: com.example.deathreset.DeathResetPlugin
+api-version: '26.2'
+author: Basic_Chicken
+description: Resets the configured hardcore world with a new random seed whenever a player dies.
+commands:
+  deathreset:
+    description: Manage the DeathReset world reset system.
+    usage: /deathreset <status|reset|resetseed|join|enable|disable|reload>
+    permission: deathreset.admin
+  join:
+    description: Join the current generated run world.
+    usage: /join
+  lobby:
+    description: Return to the lobby.
+    usage: /lobby
+  hide:
+    description: Hide the lobby sidebar for non-OP players.
+    usage: /hide
+  show:
+    description: Show the lobby sidebar for non-OP players.
+    usage: /show
+  resetseed:
+    description: Reset the active world with a new random seed.
+    usage: /resetseed
+  activeworld:
+    description: Show active world and dimension debug information.
+    usage: /activeworld
+    permission: deathreset.admin
+  resetcounters:
+    description: Clear all world and player reset counters.
+    usage: /resetcounters
+    permission: deathreset.admin
+permissions:
+  deathreset.admin:
+    description: Allows administration of DeathReset.
+    default: op
